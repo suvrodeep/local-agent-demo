@@ -1,0 +1,6 @@
+python-dotenv
+requests
+pypdf
+llama-cpp-python
+transformers
+sympy
